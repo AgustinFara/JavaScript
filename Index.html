@@ -1,12 +1,28 @@
 <!DOCTYPE html>
 <html>
     <body>
-        <p onclick='alert("Submitted")'>Paragraph</p>
+        <!-- Inline Js, dentro del tag -->
+        <h1>1 Bienvenido a JavaScript</h1>
+        <p onclick='alert("Hiciste Click")'>Click Aquí</p>
+        <p id="e1">Original paragraph</p>
+        <br>
+        <hr>
+        <br>       
+        <h1>2 Profundizando con JavaScript</h1>
+        <p id='p1' onclick="changeColor()">Paragraph text.</p>
     </body>
 </html>
 
 <script src="index.js"></script>
 <script>
+//Cambio texto del parrafo id=e1
+document.getElementById("e1").textContent = "Updated paragraph";
+
+//Me guardo e1 en una variable y le cambio el color
+let e1 = document.getElementById("e1");
+e1.style.color = "blue";
+e1.style.border = "solid";
+
 //muestro datos definidos es Index.js
 console.log(movie);
 console.log(year);
